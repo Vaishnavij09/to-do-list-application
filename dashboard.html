@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>To-DoPRO Dashboard</title>
+  <link rel="stylesheet" href="dashboard.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">To-DoPRO<span class="sub">Dashboard</span></div>
+
+    <div class="search">
+      <input id="quickSearch" placeholder="Quick search..." />
+    </div>
+
+    <label class="darkToggle">
+      <input id="darkMode" type="checkbox" />
+      <span>Dark Mode</span>
+    </label>
+
+    <!-- USER BUTTON / PILL -->
+    <div class="user-area">
+      <button id="userBtn" class="user-pill" aria-haspopup="true" aria-expanded="false" title="User menu">
+        <span class="avatar">👩🏻‍💻</span>
+        <span class="username">
+          <a href="index.html" style="color: inherit; text-decoration: none;">Vaishnavi</a>
+        </span>
+      </button>
+
+      <div id="userMenu" class="user-menu hidden" role="menu" aria-labelledby="userBtn">
+        <button class="user-menu-item" id="profileBtn" role="menuitem">Profile</button>
+        <button class="user-menu-item" id="settingsBtn" role="menuitem">Settings</button>
+        <button class="user-menu-item" id="logoutBtn" role="menuitem">Logout</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Left column -->
+    <section class="left-col">
+      <div class="card overview">
+        <h2>Overview</h2>
+        <div class="counters">
+          <div class="counter">
+            <div class="num" id="tasksCount">0</div>
+            <div class="label">Tasks</div>
+          </div>
+          <div class="counter">
+            <div class="num" id="projectsCount">5</div>
+            <div class="label">Projects</div>
+          </div>
+          <div class="counter">
+            <div class="num" id="teamsCount">12</div>
+            <div class="label">Teams</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card calendar-card">
+        <div class="cal-header">
+          <h3>Calendar</h3>
+          <div class="cal-nav">
+            <button id="prevMonth" class="nav-btn">&lt;</button>
+            <div id="monthLabel" class="month-label"></div>
+            <button id="nextMonth" class="nav-btn">&gt;</button>
+          </div>
+        </div>
+        <div id="calendar" class="calendar"></div>
+      </div>
+    </section>
+
+    <!-- Right column -->
+    <section class="right-col">
+      <div class="card quote-card">
+        <h2>Today's quote</h2>
+        <p id="quoteText" class="quote-sub">Loading Motivation...</p>
+      </div>
+
+      <div class="card activity-card">
+        <h2>Activity</h2>
+        <div id="activityList" class="activity-list">
+          <p class="muted">No activity yet — add tasks on the calendar.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Modal -->
+  <div id="modal" class="modal hidden">
+    <div class="modal-content">
+      <button id="closeModal" class="close">&times;</button>
+      <h3 id="modalDateLabel">Add task</h3>
+      <input id="taskTitle" placeholder="Task title" />
+      <textarea id="taskNote" rows="3" placeholder="Notes (optional)"></textarea>
+      <div class="modal-actions">
+        <button id="saveTask" class="btn primary">Save task</button>
+        <button id="cancelTask" class="btn">Cancel</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="dashboard.js"></script>
+</body>
+</html>

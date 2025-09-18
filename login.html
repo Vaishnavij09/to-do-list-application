@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login / Sign Up</title>
+  <link rel="stylesheet" href="login.css">
+</head>
+<body>
+  <div class="container">
+    
+    <!-- Login Form -->
+    <div class="form-container login-container">
+      <form action="index.html" method="get">
+        <h1>Login</h1>
+        <input type="text" placeholder="Email" />
+        <input type="password" placeholder="Password" />
+        <button type="submit">Login</button>
+        <p>Don't have an account?</p>
+        <a href="#" id="registerBtn">Register</a>
+      </form>
+    </div>
+
+    <!-- Sign Up Form -->
+    <div class="form-container signup-container">
+      <form>
+        <h1>Sign Up</h1>
+        <input type="text" placeholder="Username" />
+        <input type="email" placeholder="Email" />
+        <input type="password" placeholder="Password" />
+        <button type="submit">Sign Up</button>
+        <p>Already have an account?</p>
+        <a href="#" id="loginBtn">Back to Login</a>
+      </form>
+    </div>
+
+    <!-- Sliding Panel -->
+    <div class="blue-panel">
+      <h2 id="panelText">Hello, Welcome!</h2>
+    </div>
+  </div>
+
+  <script src="login.js"></script>
+</body>
+</html>

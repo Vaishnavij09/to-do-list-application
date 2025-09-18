@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>To-DoPRO</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="todo.css"/>
+
+  <script>
+    (() => {
+      if (localStorage.getItem('darkMode') === 'enabled') {
+        document.documentElement.classList.add('preload-dark');
+      }
+    })();
+  </script>
+  
+</head>
+<body>
+  <!-- Top Pink Navigation Bar -->
+  <header class="navbar">
+    <div class="nav-inner">
+      <div class="brand">
+         <img src="images/logo1.png" alt="To-Do Pro Logo" class="footer-logo-img">
+        To-Do Pro
+      </p>
+      </div>
+
+      <form class="nav-search" action="#" role="search">
+        <input type="text" placeholder="Add your task..." aria-label="Search"/>
+      </form>
+
+      <div class="nav-icons" aria-label="Quick actions">
+        <button class="icon-btn" title="Dashboard" aria-label="Dashboard" onclick="window.location.href='dashboard.html'">🧑</button>
+        <button class="icon-btn" title="Contact" aria-label="Contact" onclick="window.location.href='contact.html'">⚙️</button>
+        <button class="icon-btn" id="menuBtn" title="Menu" aria-label="Menu">☰</button>
+<!-- Floating Menu -->
+<div class="menu-popup" id="menuPopup">
+  <a href="contact.html">📞 Contact Us</a>
+  <a href="#" id="logoutBtn">🚪 Log Out</a>
+</div>
+        <label class="toggle">
+            <input type="checkbox" id="darkToggle"/>
+            <span>Dark Mode</span>
+          </label>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Hero -->
+  <main class="hero">
+    <section class="left">
+      <h1>work & life</h1>
+      <p>
+        Become focused, organized, and calm with To-DoPRO’s task manager
+        designed to help you stay on track.
+      </p>
+      <button class="cta" onclick="window.location.href='login.html'">Get Started</button>
+    </section>
+
+    <section class="right">
+      <div class="clipboard">
+        <div class="clip-head"></div>
+        <div class="sheet">
+          <div class="task">Plan Day <span class="bubble">1</span></div>
+          <div class="task">Work & Day <span class="bubble">2</span></div>
+          <div class="task">Brainstorm <span class="bubble">3</span></div>
+        </div>
+      </div>
+    </section>
+  </main>
+<!-- About Us Section -->
+<section class="about">
+    <div class="about-inner">
+      <h2>About Us</h2>
+      <div class="about-content">
+        <div class="about-text">
+          <p>
+            At <strong>To-DoPRO</strong>, we believe productivity should be simple, intuitive, and enjoyable.  
+            Our mission is to help individuals and teams stay organized, focused, and stress-free.  
+            With a clean interface and powerful features, To-DoPRO is your go-to companion for planning  
+            your day, managing work, and achieving your goals.
+          </p>
+        </div>
+        <div class="about-images">
+          <img src="images/teamwork.png" alt="Team working together">
+          <img src="images/productivity illustration.png" alt="Productivity illustration">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-container">
+      <p class="footer-logo">
+        <img src="images/logo1.png" alt="To-Do Pro Logo" class="footer-logo-img">
+        To-Do Pro
+      </p>      
+      <nav class="footer-nav">
+        <a href="#">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="faq.html">FAQ</a>
+      </nav>
+      <p class="footer-copy">&copy; <span id="year"></span> To-Do App. All rights reserved.</p>
+    </div>
+  </footer>
+  
+  <script src="todo.js"></script>
+</body>
+</html>

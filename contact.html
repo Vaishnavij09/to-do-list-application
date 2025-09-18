@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us • To-DoPRO</title>
+  <link rel="stylesheet" href="contact.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <script>
+    (() => {
+      if (localStorage.getItem('darkMode') === 'enabled') {
+        document.documentElement.classList.add('preload-dark');
+      }
+    })();
+  </script>
+  
+</head>
+<body>
+  <div class="container">
+    <h1>Contact Us</h1>
+    <p class="desc">
+      Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
+      Seit dovisdened tempor incididunt ut labore et dolore magna aliqua.
+    </p>
+
+    <!-- Info Section -->
+    <div class="info-box">
+      <div class="info">
+        <i class="icon">📞</i>
+        <h3>Phone No.</h3>
+        <p>122 225,2008</p>
+      </div>
+      <div class="info">
+        <i class="icon">📧</i>
+        <h3>E-mail</h3>
+        <p>https://camps.com</p>
+      </div>
+      <div class="info">
+        <i class="icon">📍</i>
+        <h3>Address</h3>
+        <p>324 BM Smell City</p>
+      </div>
+      <div class="info">
+        <i class="icon">⏰</i>
+        <h3>Opening Hours</h3>
+        <p>May 11 • 2:03 AM</p>
+      </div>
+    </div>
+
+    <!-- Form Section -->
+    <div class="form-section">
+      <form>
+        <div class="row">
+          <input type="text" placeholder="First Name" required />
+          <input type="text" placeholder="Last Name" required />
+        </div>
+        <input type="email" placeholder="E-mail" required />
+        <textarea placeholder="Message" required></textarea>
+        <button type="submit" class="send-btn">SEND MESSAGE</button>
+      </form>
+
+      <div class="illustration">
+        <img src="https://i.postimg.cc/zvWnTwvh/contact-illustration.png" alt="Girl on laptop" />
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <h2 class="follow">Follow Us</h2>
+  </div>
+
+  <script src="design.js"></script>
+</body>
+</html>

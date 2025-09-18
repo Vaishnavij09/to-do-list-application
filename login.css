@@ -1,0 +1,137 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #ffffff; /* full white background */
+}
+
+.container {
+  width: 100vw;   /* full width */
+  height: 100vh;  /* full height */
+  position: relative;
+  overflow: hidden;
+  background: #fff; /* or remove if you only want panel+forms */
+  border-radius: 0; /* no rounded corners */
+  box-shadow: none; /* remove shadow */
+}
+
+.form-container {
+  width: 50%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  transition: all 0.6s ease-in-out;
+  position: absolute;
+  top: 0;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  width: 70%;
+  text-align: center;
+}
+
+form h1 {
+  margin-bottom: 10px;
+}
+
+form input {
+  padding: 12px;
+  border: none;
+  outline: none;
+  border-radius: 8px;
+  background: #f0f0f0;
+}
+
+form button {
+  padding: 12px;
+  border: none;
+  border-radius: 25px;
+  background: #9b5de5;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+form button:hover {
+  background: #7a3bc9;
+}
+
+form a {
+  color: #333;
+  font-size: 14px;
+  text-decoration: none;
+  cursor: pointer;
+  
+}
+
+.login-container {
+  left: 0;
+}
+
+.signup-container {
+  right: -50%;
+}
+
+.container.active .login-container {
+  transform: translateX(-100%);
+}
+
+.container.active .signup-container {
+  transform: translateX(-100%);
+}
+
+.blue-panel {
+  width: 50%;
+  height: 100%;
+  background: linear-gradient(135deg, #fe94a4, #e691f4); /* light pink → lavender */
+  position: absolute;
+  top: 0;
+  right: 0;
+  transition: transform 0.6s ease-in-out;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  font-size: 24px;
+  font-weight: bold;
+  text-align: center;
+  padding: 20px;
+}
+
+.container.active .blue-panel {
+  transform: translateX(-100%);
+}
+
+.panel-content {
+  text-align: center;
+}
+
+.blue-panel button {
+  margin-top: 15px;
+  padding: 10px 25px;
+  border: 2px solid #fff;
+  border-radius: 25px;
+  background: transparent;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.blue-panel button:hover {
+  background: rgba(255,255,255,0.2);
+}

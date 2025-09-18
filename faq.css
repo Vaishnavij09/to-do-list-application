@@ -1,0 +1,121 @@
+/* =======================
+   Color Theme Variables
+========================== */
+:root {
+    --bg1: #ff9ad0;       /* Light pink background */
+    --bg2: #a88dff;       /* Light purple (FAQ card background) */
+    --pink-bar1: #ff7fb0; /* Not used in this version */
+    --pink-bar2: #ff9ec6; /* Footer background */
+    --card: #ffffff;      /* White */
+    --ink: #1a1a1a;       /* Dark text */
+    --muted: #ffffffcc;   /* Semi-transparent white */
+    --accent: #6a2dff;    /* Accent purple */
+    --chip: #ff67c6;      /* Optional pink chip */
+}
+
+/* =======================
+   Reset & Base Styles
+========================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--bg1); /* Pink background */
+    color: var(--ink);
+    line-height: 1.6;
+}
+
+/* =======================
+   Main FAQ Section
+========================== */
+main {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+.faq-section {
+    background-color: var(--bg2); /* Light purple */
+    width: 90vw;
+    max-width: 1200px;
+    padding: 50px 40px;
+    border-radius: 16px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    overflow-y: auto;
+}
+
+.faq-section h1 {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 40px;
+    color: var(--card); /* White */
+}
+
+/* =======================
+   FAQ Items
+========================== */
+.faq-item {
+    margin-bottom: 30px;
+    background-color: var(--card);
+    padding: 20px 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.faq-item:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+}
+
+.faq-item h2 {
+    font-size: 1.25rem;
+    color: var(--accent);
+    margin-bottom: 10px;
+}
+
+.faq-item p {
+    font-size: 1rem;
+    color: var(--ink);
+}
+
+/* =======================
+   Footer
+========================== */
+footer {
+    background-color: var(--pink-bar2); /* Soft pink */
+    color: var(--card);
+    text-align: center;
+    padding: 20px;
+    font-size: 0.95rem;
+}
+
+/* =======================
+   Responsive Design
+========================== */
+@media (max-width: 768px) {
+    .faq-section {
+        padding: 30px 20px;
+    }
+
+    .faq-item h2 {
+        font-size: 1.1rem;
+    }
+
+    .faq-item p {
+        font-size: 0.95rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .faq-section h1 {
+        font-size: 2rem;
+    }
+}
